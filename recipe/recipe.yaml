@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: materialx
-  version: "1.39.5"
+  version: "1.39.6"
 
 recipe:
   name: ${{ name }}
@@ -10,7 +10,7 @@ recipe:
 
 source:
   url: https://github.com/AcademySoftwareFoundation/MaterialX/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: c0d739b70a36f6f72888a0e8e66db5c83ae87c40737cc9b51c108166804f3a3b
+  sha256: cfab0ca2a2be2059d780576a56982d6d1a6ff3335cbf84d376eadf3aca321fbd
   patches:
     # The data libraries are installed to share/materialx/libraries (see
     # build-lib.sh); teach getDefaultDataSearchPath() to look there too.
